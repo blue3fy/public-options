@@ -1,0 +1,15 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "public-options": {
+      "type": "stdio",
+      "command": "node",
+      "args": ["./server.mjs"],
+      "cwd": "${PLUGIN_ROOT}",
+      "env": {
+        "PUBLIC_OPTIONS_USER_AGENT": "${PUBLIC_OPTIONS_USER_AGENT}",
+        "PUBLIC_OPTIONS_PYTHON": "${PUBLIC_OPTIONS_PYTHON}"
+      }
+    }
+  }
+}

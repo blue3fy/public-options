@@ -1,0 +1,17 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "public-options",
+  "version": "0.1.0",
+  "description": "Fetch public-delayed US underlying quotes and options chains (expiry, strike, right, bid, ask, mid, IV when provided, volume, open interest) from unofficial Nasdaq.com market-activity JSON. Not IBKR executable quotes; no orders.",
+  "author": {
+    "name": "ii blue"
+  },
+  "license": "MIT",
+  "keywords": [
+    "options",
+    "quotes",
+    "nasdaq",
+    "delayed",
+    "public-delayed"
+  ]
+}
